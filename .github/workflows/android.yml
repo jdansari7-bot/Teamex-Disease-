@@ -35,4 +35,4 @@ jobs:
         with:
           name: Teamex-Disease-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
+        
